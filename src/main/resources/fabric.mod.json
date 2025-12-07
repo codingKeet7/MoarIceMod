@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "moaricemod",
+	"version": "${version}",
+	"name": "Moar Ice Mod",
+	"description": "A mod to give you moar ice",
+	"authors": [
+		"AssortedPoultryGames (aka GoldenGoose)"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/moaricemod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.assorted.moaricemod.MoarIceMod"
+		],
+		"fabric-datagen": [
+			"net.assorted.moaricemod.MoarIceModDataGenerator"
+		],
+		"client": [
+			"net.assorted.moaricemod.MoarIceClient"
+		]
+	},
+	"mixins": [
+		"moaricemod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
